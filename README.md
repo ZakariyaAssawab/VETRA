@@ -35,7 +35,7 @@ VETRA is a live multi-equity options and quantitative analytics terminal built w
 ### Backend
 
 ```bash
-python -m pip install -r requirements.txt
+python -m pip install -r Backend/requirements.txt
 python -m uvicorn Backend.app:app --host 127.0.0.1 --port 8010
 ```
 
